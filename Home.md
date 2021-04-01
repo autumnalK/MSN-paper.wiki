@@ -26,6 +26,16 @@
 * 机器学习部分采用了随机森林模型，10折交叉验证方法进行实验。提取了图的结构性（例：社群分布、节点的度数）和内容性（例：HTTP请求的URL长度）两部分的特征。
 * 本文以跨层的上下文解决了WEB端对于广告和追踪器阻塞的准确性问题；以机器学习的方法解决了可扩展性的问题。
 
+## 2021-3-22
+### How Dataset Characteristics Affect the Robustness of Collaborative Recommendation Models
+#### Yashar Deldjoo, Tommaso Di Noia, Eugenio Di Sciascio, Felice Antonio Merra
+
+* 论文主要内容：研究分析了数据集特征对于协同过滤(CF)推荐系统鲁棒性的影响，具体来说是对先令攻击(shilling attack)有效性的影响。
+* 创新性：别的研究集中于攻击策略，攻击需要掌握的知识，攻击的检测算法和预防策略，他们是第一个从数据集特征入手分析推荐性能的。
+* 从URM(User Rating Matrix)出发，从结构、分布和基于值的三个角度提取了六个自变量特征，利用解释模型进行分析。
+* 对三个数据集、三种推荐系统算法和六种攻击算法进行了实验，得出结构特征影响较大，基于值的特征（标准差）没有影响的结论。
+* 可以学习的：他们对数据的分析比较solid，有非常数学的精确的置信系数等结果，而不是我们可能画个可视化图就得出结论了。
+
 ## 2021-3-29
 ### Humor Detection in Product Question Answering Systems
 #### Yftah Ziser,Elad Kravi,David Carmel

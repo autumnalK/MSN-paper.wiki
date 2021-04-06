@@ -1,0 +1,6 @@
+Config2Spec: Mining Network Specifications from Network Configurations
+Rüdiger Birkner， Dana Drachsler-Cohen， Laurent Vanbever， Martin Vechev，ETH Zürich， Technion
+* 论文主要内容：提出一种新的自动生成网络说明的工具，主要通过数据面分析和控制面验证两种方法结合达到精确快速地生成网络说明的目的
+* 添加了预测器判断每次运行时应当使用哪种方法以提升效率，通常首先选用数据面分析，再使用控制面验证
+* 提出基于规则集合的环境选取方式，当使用数据面分析方法时可以用更少的环境删除更多的不可行规则
+* 提出预先删除和组合，在控制面验证部分大幅度提升效率

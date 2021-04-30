@@ -89,11 +89,13 @@
 ### Social Factors in Closed-Network Content Consumption
 #### Parisa Kaghazgaran, Maarten Bos, Leonardo Neves and Neil Shah
 
-* 论文主要内容:利用snapchat数据，研究了closed-network中的内容消费（content consumption）行为
+* 论文主要内容:利用snapchat数据，研究了closed-network中的内容消费（content consumption）行为。
+* closed-network 不同于open-network的意义：更能反映用户与亲密朋友的互动，但这方面研究很少。
 * 提出并解答了三个问题：
   * RQ1 用户对不同发送者的内容消费行为是否有不同？
   * RQ2 这些行为是否能用社会学因素（social factors）来解释？
   * RQ3 我们能不能用这些social factors来预测未来的内容消费行为？
+    * 用处：给用户展示好友的内容时候进行排序之类，提升用户体验。
 * 研究分析结果：
   * 用户对好友的内容消费是高度偏斜的。
   * 用户的偏好和 engagement-based social factors（如过往的chat/snap/storie的频率/总量）是正相关的，但network-based factors（如成为好友的时间、共同好友的数量）关系不大。

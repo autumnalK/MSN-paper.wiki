@@ -100,3 +100,16 @@
   * 用户对好友的内容消费是高度偏斜的。
   * 用户的偏好和 engagement-based social factors（如过往的chat/snap/storie的频率/总量）是正相关的，但network-based factors（如成为好友的时间、共同好友的数量）关系不大。
   * 在预测任务中，同样是engagement-based social factors比较有用，network-based factors的作用几乎没有。
+
+# 2021-05-04
+## Modeling Extreme Events in Time Series Prediction
+### Daizong Ding, Mi Zhang, Xudong Pan, Min Yang, Xiangnan He
+* 论文针对时序数据预测中的极端事件导致欠拟合或是过拟合的现象，提出了基于记忆网络的神经结构以及一种全新的损失函数，并且通过实验验证了模型各部分的有效性。
+* 基于记忆的神经结构
+  * 目的是为了记忆历史事件中发生过的极端事件
+  * 在$t$时刻，得到最初时刻到t时刻每个时间窗口的GRU的嵌入以及每个时间窗口之后是否出现了极端事件（-1,0,1）
+  * 基于每个时间窗口的嵌入计算一个注意力分数，与窗口之后是否出现极端事件相乘，得到极端事件指示器$u_t$
+  * 将$u_t$与$t$时刻的GRU的输出相加得到模型最后的输出
+* 极值损失 EVL
+  * 通过真实数据分布的重尾分布，对数据的尾部进行建模
+  * 将尾部的模型与极端事件指示器$u_t$结合得到EVL

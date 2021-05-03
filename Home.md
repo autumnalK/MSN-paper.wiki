@@ -101,9 +101,9 @@
   * 用户的偏好和 engagement-based social factors（如过往的chat/snap/storie的频率/总量）是正相关的，但network-based factors（如成为好友的时间、共同好友的数量）关系不大。
   * 在预测任务中，同样是engagement-based social factors比较有用，network-based factors的作用几乎没有。
 
-# 2021-05-04
-## Modeling Extreme Events in Time Series Prediction
-### Daizong Ding, Mi Zhang, Xudong Pan, Min Yang, Xiangnan He
+## 2021-05-04
+### Modeling Extreme Events in Time Series Prediction
+#### Daizong Ding, Mi Zhang, Xudong Pan, Min Yang, Xiangnan He
 * 论文针对时序数据预测中的极端事件导致欠拟合或是过拟合的现象，提出了基于记忆网络的神经结构以及一种全新的损失函数，并且通过实验验证了模型各部分的有效性。
 * 基于记忆的神经结构
   * 目的是为了记忆历史事件中发生过的极端事件

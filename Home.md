@@ -113,3 +113,12 @@
 * 极值损失 EVL
   * 通过真实数据分布的重尾分布，对数据的尾部进行建模
   * 将尾部的模型与极端事件指示器$u_t$结合得到EVL
+
+## 2021-05-17
+### Knowing your FATE: Friendship, Action and Temporal Explanations for User Engagement Prediction on Social Apps
+#### Xianfeng Tang, Yozen Liu, Neil Shah, Xiaolin Shi, Prasenjit Mitra, Suhang Wang
+* 论文主要研究了在社交应用的快速增长和普及背景下，如何更好地进行社交网络应用的可解释用户参与度预测。
+  * 首先，基于对未来指标的预期，为各种业务场景提出了灵活可变的用户参与度定义。
+  * 接下来，设计了一个端到端的神经框架“FATE”，它包含了三个影响用户参与度关键因素，即友谊、用户行为和时间动态，以实现可解释的参与度预测。FATE使用基于张量的图形神经网络(GNN)、LSTM和混合注意机制，该机制允许：(a)基于不同特征类别的学习权重的预测解释，(b)降低网络复杂性，以及(c)提高预测精度和训练/预测时间的性能。
+* 在Snapchat的两个大规模数据集上进行了广泛的实验，其中FATE的性能优于最先进的方法，误差约为10%，运行时间减少约为20%。
+* 评估了来自FATE的解释，显示出很强的定量和定性性能。

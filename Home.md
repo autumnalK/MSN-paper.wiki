@@ -125,3 +125,15 @@
     * 提高预测精度和训练、预测的性能。
 * 在Snapchat的两个大规模数据集上进行了实验，其中FATE的性能优于最先进的方法，误差约为10%，运行时间减少约20%。
 * 评估了来自FATE的解释，显示出很强的定量和定性性能。
+
+## 2021-05-24
+### Ghost Calls from Operational 4G Call Systems: IMS Vulnerability, Call DoS A!ack, and Countermeasure
+#### Yu-Han Lu, Chi-Yu Li, Yao-Yu Li, Sandy Hsin-Yu Hsiao，Tian Xie, Guan-Hua Tu，Wei-Xun Chen
+* 论文主要研究了4G通讯下手机受到攻击的可能性，提出了IMS系统的一些缺陷，并给出解决方案。
+* 论文认为IMS系统目前有三大缺点：
+  * 不具有app level的数据源验证机制；
+  * 允许caller并行发送通话请求；
+  * callee可能会卡在通话过程当中。
+* 利用多台设备和编写的app，验证了这三个问题确实存在。
+* 对现有设备进行了attack，发现attack成功概率达到99.0%；发现在attack的同时还能观测到victim的当前状态。
+* 对设备是否能被attack进行预测，准确率在96%以上。

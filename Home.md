@@ -137,3 +137,11 @@
 * 利用多台设备和编写的app，验证了这三个问题确实存在。
 * 对现有设备进行了attack，发现attack成功概率达到99.0%；发现在attack的同时还能观测到victim的当前状态。
 * 对设备是否能被attack进行预测，准确率在96%以上。
+
+## 2021-5-31
+### millions-of-tiny-databases
+#### Marc Brooker, Tao Chen, Fan Ping
+
+- 论文主要针对旧有的分布式数据库模型提出了一种新的模型，以求保持availability的同时，减小blast radius(损坏半径)。
+- 该分布式系统将client、primary、replica等多个node置于同一个cell内，用key/value的方式组织管理不同的cell。实验显示，cell中node的数目和availability是一个权衡。
+- 这样的设计模式使得blast radius得以减少，更加容易发现bug，减少过载问题。
